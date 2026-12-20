@@ -1,17 +1,16 @@
-## Hi there 👋
 # Hi, I'm Sipha Kotsoana 👋
 
-### Aspiring Data Analyst | SQL | Excel | Power BI | DuckDB
+### Learning Data Analyst | SQL | Excel | Power BI | DuckDB
 
 Welcome to my GitHub portfolio!
 
-I'm an aspiring Data Analyst developing my skills in data analysis, data cleaning, querying and visualisation. I enjoy exploring data, identifying trends and turning information into meaningful business insights.
+I am Learning Data Analyst developing my skills in data analysis, data cleaning, querying and visualization. I enjoy exploring data, identifying trends and turning information into meaningful business insights.
 
 ### 🛠️ Skills & Tools
 
 - **SQL:** SELECT, filtering, JOINs, GROUP BY, aggregations and data analysis.
-- **Microsoft Excel:** Data organisation, cleaning, formulas and analysis.
-- **Power BI:** Learning data visualisation and dashboard development.
+- **Microsoft Excel:** Data organization, cleaning, formulas and analysis.
+- **Power BI:** Learning data visualization and dashboard development.
 - **DuckDB:** Exploring and querying datasets.
 
 ### 📊 Featured Projects
